@@ -1,0 +1,119 @@
+/* 🌸 Estilo general */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: linear-gradient(to bottom, #dbeafe, #bfdbfe);
+  color: #1e3a8a;
+  text-align: center;
+}
+
+/* Encabezado */
+header {
+  background-color: #93c5fd;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.8em;
+  color: #1e40af;
+}
+
+/* Menú */
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0 0 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #1e3a8a;
+  background: #bfdbfe;
+  padding: 10px 20px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+  background-color: #60a5fa;
+  color: white;
+  box-shadow: 0 0 10px #93c5fd;
+}
+
+/* Contenido */
+.contenido {
+  padding: 40px 20px;
+}
+
+h2 {
+  color: #1e40af;
+  margin-bottom: 20px;
+}
+
+/* Galería */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(3, 2fr);
+  gap: 15px;
+  padding: 10px;
+}
+
+.galeria img {
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.galeria img:hover {
+  transform: scale(1.05);
+}
+
+/* Videos */
+.videos video {
+  width: 300px;
+  margin: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Audios */
+.audios audio {
+  display: block;
+  margin: 15px auto;
+}
+
+/* Firma */
+.firma {
+  font-size: 0.9em;
+  color: #1e3a8a;
+  margin-top: 20px;
+}
+
+/* Footer */
+footer {
+  background-color: #93c5fd;
+  color: #1e40af;
+  padding: 15px;
+  font-weight: 500;
+  border-top: 2px solid #60a5fa;
+}
+
+/* ✰ Estrellas decorativas */
+body::before {
+  content: "✰ ✰ ✰";
+  position: fixed;
+  top: 10px;
+  right: 20px;
+  color: #bfdbfe;
+  font-size: 1.5em;
+  opacity: 0.8;
+}
